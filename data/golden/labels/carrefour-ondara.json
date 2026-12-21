@@ -1,0 +1,61 @@
+{
+  "source": "images/carrefour-ondara.jpg",
+  "document_type": "receipt",
+  "merchant": "Carrefour",
+  "total": "42.69",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "ZUMO HOHES C 1L",
+      "amount": "12.36",
+      "category_slug": "groceries",
+      "quantity": "4"
+    },
+    {
+      "name_original": "MAQUINILLA MUJER 4U",
+      "amount": "4.35"
+    },
+    {
+      "name_original": "QUESO COTTAGE 175G",
+      "amount": "2.94",
+      "category_slug": "groceries",
+      "quantity": "2"
+    },
+    {
+      "name_original": "QUESO GRANOROLO 150G",
+      "amount": "5.25",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "QUESO GRUYERE",
+      "amount": "7.29",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "QUESO OLD AMSTERDAM",
+      "amount": "4.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "CILANTRO CORTADO",
+      "amount": "1.25",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "COL BLANCA",
+      "amount": "2.01",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "COL BLANCA",
+      "amount": "2.10",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "BOLSA 48X60CM",
+      "amount": "0.15",
+      "category_slug": "groceries"
+    }
+  ],
+  "notes": "THE DATE IS A PROMOTION, NOT A PURCHASE. The only date-shaped text on the photo is the campaign banner under the shop name - 'DEL 11 AL 13 DE SEPTIEMBRE / VUELTA AL COLE SOLIDARIA' - printed in a decorative face the OCR mangles to 'DELTMAL 1306 SEPTIEMBRE'. The purchase date and time are further down the roll, below where this photo ends. So NO date may be extracted. Production read it as 2026-09-13 on 2026-09-12 and said so in its own warning ('Date year missing, OCR error ... interpreted as 13 September'), which makes this the first case where the model states it is guessing and guesses anyway - and lands a receipt in the FUTURE. masymas-denia-2 covers an absent date; this covers an absent date with a decoy, and bank-statement-denia covers a date that is real but means something else. Also here: '14 ART.' reconciles only because two lines carry quantities (4 x 3,09 and 2 x 1,47) - counting rows gives 10; two COL BLANCA lines at 2,01 and 2,10 are separate weighings and must not merge; the 0,15 carrier bag is a line; and the four-row BASE/CUOTA tax block ends in a second 42,69 that is the same total, not another purchase. THE RAZOR'S CATEGORY IS DELIBERATELY UNSCORED, like moonchild's merchant and date: the phone answered the household's own 'Personal Care', the eval seeds the default set, and nothing in that set is a home for toiletries - the model says groceries because it is a supermarket and health is equally arguable. Scoring it would make the case red for ever over a field it does not exist to test."
+}

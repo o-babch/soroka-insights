@@ -1,0 +1,42 @@
+{
+  "source": "pdf/benivet-benissa.pdf",
+  "document_type": "invoice",
+  "merchant": "Benivet",
+  "date": "2026-08-24",
+  "total": "94.50",
+  "currency": "EUR",
+  "expected_flags": "A veterinary services invoice, and a PDF with real text rather than a scan. Three lines read TRATAMIENTO VETERINARIO with different amounts (32,00 / 20,00 / 2,50) and must stay three lines - only their barcodes differ. The column order is Cantidad, Concepto, Cod.Barras, IVA, Precio, Dto, Importe, so the 21,00 VAT RATE sits between two money columns exactly where a line amount looks like it belongs; the 2,00 x 10,00 = 20,00 row is what tells Precio from Importe. Nothing seeded fits a vet, so this case scores the PROPOSAL and accepts `health` as the best-effort slug. It first shipped demanding `pets` and failed every model identically (2026-09-07): `pets` exists only as a CUSTOM category in the household this receipt came from, and the eval seeds the default set - a trap for any case pulled from production. CITOLOGÍA keeps its accent. The customer block (name, address, NIE, phone) and the attending vet's name were REDACTED out of the fixture on 2026-09-07 - fitz redactions, so the text is gone rather than covered; nothing scored here depended on them. Merchant is the trading name Benivet, not the printed 'BENIVET BENISSA S.L' - the same call the owner made for bar-la-tita and Сільпо on 2026-09-07: the name a payer recognises, not the legal entity.",
+  "expect_proposal": true,
+  "line_items": [
+    {
+      "name_original": "CONSULTA MENOR",
+      "quantity": "1.00",
+      "amount": "20.00",
+      "category_slug": "health"
+    },
+    {
+      "name_original": "CITOLOGÍA DE REVISION",
+      "quantity": "1.00",
+      "amount": "20.00",
+      "category_slug": "health"
+    },
+    {
+      "name_original": "TRATAMIENTO VETERINARIO",
+      "quantity": "1.00",
+      "amount": "32.00",
+      "category_slug": "health"
+    },
+    {
+      "name_original": "TRATAMIENTO VETERINARIO",
+      "quantity": "2.00",
+      "amount": "20.00",
+      "category_slug": "health"
+    },
+    {
+      "name_original": "TRATAMIENTO VETERINARIO",
+      "quantity": "1.00",
+      "amount": "2.50",
+      "category_slug": "health"
+    }
+  ]
+}

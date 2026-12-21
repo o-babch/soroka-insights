@@ -1,0 +1,89 @@
+{
+  "source": "images/cult-eco-albara-2.jpg",
+  "document_type": "invoice",
+  "merchant": "cult-eco pego",
+  "date": "2026-08-06",
+  "total": "123.19",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "patata",
+      "quantity": "5,15",
+      "amount": "10.30",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "xerri",
+      "quantity": "1",
+      "amount": "6.00",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "pepino",
+      "quantity": "1,35",
+      "amount": "4.73",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "papaya",
+      "quantity": "1,59",
+      "amount": "9.54",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "pimiento rojo",
+      "quantity": "0,83",
+      "amount": "3.74",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "melocoton",
+      "quantity": "2,04",
+      "amount": "12.24",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "paraguayo",
+      "quantity": "2,1",
+      "amount": "12.60",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "melon blanco",
+      "quantity": "1,76",
+      "amount": "7.04",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "sandia",
+      "quantity": "3,35",
+      "amount": "5.36",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "royal",
+      "quantity": "1,05",
+      "amount": "3.15",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "arandanos",
+      "quantity": "1",
+      "amount": "27.00",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "huevos",
+      "quantity": "3",
+      "amount": "19.50",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "cebollas",
+      "quantity": "1",
+      "amount": "2.00",
+      "category_slug": "groceries"
+    }
+  ],
+  "notes": "A second albaran from the same grower as cult-eco-albara, and it earns its place for one reason: THE SHOP'S OWN ARITHMETIC IS A CENT OUT. The printed import column sums to 123,20 while the printed Total is 123,19 - per-line rounding (1,35 x 3,50 = 4,725 -> 4,73 and 0,83 x 4,50 = 3,735 -> 3,74). Reading it correctly therefore leaves a one-cent gap that no discount explains, which is precisely the pattern receipt_006 tells the model to re-read a row over. It must not: the amounts are right as printed and the total is right as printed. The eval's arithmetic check allows two cents for exactly this. HANDWRITTEN-STYLE FORM in Valencian (quantitat / concepte / preu / import) with the quantity column on the far left and the amount on the far right, several rows apart on the page. 'xerri' is a local spelling and 'royal' is a melon variety - neither is a brand. THE FILE IS STORED ROTATED 90 degrees, and the paper is creased across the table."
+}

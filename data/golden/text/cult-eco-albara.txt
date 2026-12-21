@@ -1,0 +1,20 @@
+cult-eco pego sc          Albara
+cif J-54629324            No de albara
+sant lluis 1 3er 03780 Pego   Data  23/07/2026
+Telefons [redacted]
+Correu electronic: cultecopego@gmail.com
+Client: [redacted]
+
+quantitat  concepte        preu   import
+0,5        xerri           6,00   3,00
+0,615      pepino          3,50   2,15
+0,73       pebrera rotja   4,50   3,29
+0,84       melocoto        6,00   5,04
+2,025      paraguaio       6,00   12,15
+2,03       melo blabnc     4,00   8,12
+16,6       melo dalger     1,50   24,90
+0,64       brocoli         4,50   2,88
+1          arandanos       26,00  26,00
+2          ous             6,50   13,00
+
+Total   100,53 EUR

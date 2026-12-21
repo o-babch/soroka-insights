@@ -1,0 +1,41 @@
+{
+  "source": "images/bar-la-tita.jpg",
+  "document_type": "receipt",
+  "merchant": "Hospedaje Bar La Tita",
+  "date": "2026-09-06",
+  "total": "89.80",
+  "currency": "EUR",
+  "expected_flags": "An UNPAID proforma: the receipt says PENDIENTE DE PAGO and FACTURA PROFORMA, and the extraction must still read it as the expense it will become (warned, not refused). Two item names are cut off by the printer's column width - 'Vieiras (del Pac  ico. Ti' and 'Chipirones fritos con pat' - and the first has lost its accent ON PAPER; the truncated text is the ground truth and must not be 'corrected' into Pacifico. Quantity is printed before the description. The 10% VAT block prints Base 81,64 and Cuota 8,16 each under the word Total, and neither is what was owed - the items sum to the gross 89,80. Merchant is the FULL printed header 'Hospedaje Bar La Tita'. It was first labelled with the short trading name on my recommendation that the model returns it - which receipt_010 disproved, reading the header literally 3/3 where 009 gave the short name 3 of 4. Ground truth here is what the receipt says, so the eval detects misreading rather than arbitrating naming style; the household's own renaming happens in the app, not in a label (owner, 2026-09-07).",
+  "line_items": [
+    {
+      "name_original": "Agua GAS",
+      "quantity": "3",
+      "amount": "6.30",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Pulpo Feira",
+      "quantity": "1",
+      "amount": "20.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Vieiras (del Pac  ico. Ti",
+      "quantity": "1",
+      "amount": "19.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Chipirones fritos con pat",
+      "quantity": "2",
+      "amount": "30.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Ensalada Tita",
+      "quantity": "1",
+      "amount": "14.50",
+      "category_slug": "eating_out"
+    }
+  ]
+}

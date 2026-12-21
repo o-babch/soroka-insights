@@ -1,0 +1,17 @@
+{
+  "source": "images/olives-dasi.jpg",
+  "document_type": "receipt",
+  "merchant": "Olives Dasi",
+  "date": "2026-08-07",
+  "total": "26.84",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "1",
+      "quantity": "1,220 kg",
+      "amount": "26.84",
+      "category_slug": "groceries"
+    }
+  ],
+  "notes": "A weighed single-item receipt, and the cleanest test yet of two rules at once. THE UNIT PRICE TRAP: the row reads '1  1,220  22,00  26,84' under headers ART / kg / EUR-per-kg / EUR. 22,00 is the price of a kilo and 26,84 is what the row cost; taking 22,00 as the amount would be wrong and would still look plausible. THE BASE IMPONIBLE TRAP: the footer prints 'IVA 10.00%  Base 24,40  T.IVA 2,44  Total 26,84' - 24,40 is the ex-VAT base and reads like a total, and 2,44 reads like a small item. Neither is a purchase. NO PRODUCT NAME IS PRINTED: the ART column holds the line number '1' and nothing else, so name_original is unscored - this is a case that must not invent a product from the shop's name, and must still return the line rather than dropping it. MERCHANT is the brand 'OLIVES DASI'; the redacted lines under the address are the proprietor's name and tax id, neither of which names a shop. Date is 07/AGO/26 with a Spanish month abbreviation. THE FILE IS STORED ROTATED 90 degrees - the text runs bottom-to-top in the raw pixels."
+}

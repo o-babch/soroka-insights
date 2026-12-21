@@ -1,0 +1,39 @@
+{
+  "source": "images/ecoveritas-vale-document-number.jpg",
+  "document_type": "screenshot",
+  "merchant": "Veritas",
+  "merchant_also": [
+    "Ecoveritas"
+  ],
+  "date": null,
+  "total": "63.85",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "Choco a la Taza c/Leche ECO",
+      "quantity": "1.000",
+      "amount": "1.90",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Cookie cacahuete 70g ECO",
+      "quantity": "1.000",
+      "amount": "2.45",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Croissant frankfurt vegano 105g E",
+      "quantity": "1.000",
+      "amount": "2.35",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Nuez de Brasil 1kg ECO",
+      "quantity": "1.000",
+      "amount": "58.30",
+      "category_slug": "groceries"
+    }
+  ],
+  "discount_total": "1.15",
+  "notes": "Owner household, pulled 2026-11-16. Document number 2026/T60510/00031395 is the only date-shaped string; production answered 2026-05-10 for an October purchase. No date printed, so null. VALE 1.15 is an ecos redemption, a discount by the owner decision recorded on veritas-points: total 63.85, what the card (TEF) paid, against a 65.00 TOTAL A PAGAR. Merchant: veritas logo over an Ecoveritas, S.A. letterhead; both names accepted (owner, 2026-11-16)."
+}

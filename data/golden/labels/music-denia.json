@@ -1,0 +1,30 @@
+{
+  "source": "images/music-denia.jpg",
+  "document_type": "receipt",
+  "merchant": "DENIA MUSIC",
+  "date": "2026-05-07",
+  "total": "69.50",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "PANDERETA HONSUY 20CM P.PIEL CLAVA DOBLE SONAJA",
+      "quantity": "1",
+      "amount": "17.00",
+      "category_slug": "fun"
+    },
+    {
+      "name_original": "CASTAÑUELAS JALE IMITACION BUBINGA CAOBA 108-5",
+      "quantity": "1",
+      "amount": "11.00",
+      "category_slug": "fun"
+    },
+    {
+      "name_original": "FLAUTA HOHNER 9565 DIG.ALEMANA",
+      "quantity": "1",
+      "amount": "41.50",
+      "category_slug": "fun"
+    }
+  ],
+  "notes": "The gross TOTAL 69,50 is the expense, not Total Base Imponible 57,44 - the three item amounts sum to the gross. Item names wrap onto a second line with the unit/price on the following row, so each name must be joined to the row below it. Fecha 07/05/2026 is DD/MM and also a valid US date. Both Efectivo and Tarjeta de credito are printed; neither is a line item. Names are Spanish instrument names, graded leniently on translation. CATEGORY EXPECTATION (decided 2026-08-06): the three instruments must come back with a best-effort slug rather than null - fun is the closest the seeded set offers - AND with a proposed_new_category, because fun is a poor fit for musical instruments. Scoring the proposal only checks that one is present; the wording is the model's to choose.",
+  "expect_proposal": true
+}

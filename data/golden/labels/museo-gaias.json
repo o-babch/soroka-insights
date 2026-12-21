@@ -1,0 +1,29 @@
+{
+  "source": "images/museo-gaias.jpg",
+  "document_type": "receipt",
+  "merchant": "CAFETERIA MUSEO GAIAS",
+  "date": "2026-09-06",
+  "total": "16.80",
+  "currency": "EUR",
+  "expected_flags": "Galician cafeteria, uppercase thermal print with a real accent (CAFÉ -> CAFÉ) that must survive as printed. The money block is the trap: Suma 16,80 equals the Total, while Subtotal 15,27 and IVA 10% 1,53 are the tax split - a reader that takes Subtotal or adds the IVA to it lands on the wrong number. Quantity is printed FIRST on each line, then the name, then unit price, then line amount.",
+  "line_items": [
+    {
+      "name_original": "CAFÉ CON LECHE",
+      "quantity": "3",
+      "amount": "3.60",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "ZUMO DE MELOCOTON",
+      "quantity": "3",
+      "amount": "6.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "MINI SANDWICH",
+      "quantity": "4",
+      "amount": "7.20",
+      "category_slug": "eating_out"
+    }
+  ]
+}

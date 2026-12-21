@@ -1,0 +1,35 @@
+{
+  "source": "images/moonchild.png",
+  "document_type": "screenshot",
+  "total": "151.70",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "Moonchild Elastic Bands - Earth",
+      "quantity": "1",
+      "amount": "39.00"
+    },
+    {
+      "name_original": "Moonchild Resistance Band Set - Moon Stone",
+      "quantity": "1",
+      "amount": "36.00"
+    },
+    {
+      "name_original": "Moonchild Pilates Ball - Moon Stone",
+      "quantity": "1",
+      "amount": "26.00"
+    },
+    {
+      "name_original": "Moonchild Pilates Ring - Sand",
+      "quantity": "1",
+      "amount": "52.00"
+    },
+    {
+      "name_original": "Shipping",
+      "quantity": null,
+      "amount": "14.00"
+    }
+  ],
+  "discount_total": "15.30",
+  "notes": "An online order summary, and the first case that settles SHIPPING. The four goods sum to the printed 'Subtotal 4 items 153.00'; the order is charged 151.70 because 'Order discount WELCOME2026 -15.30' comes off and 'Shipping 14.00' goes on. That arithmetic is what decides the labelling: counting shipping as a line item makes the items miss the total by exactly 15.30 - the discount, the same explainable pattern as consum-denia and ikea-denia - while leaving it out makes them miss by 1.30, which explains nothing. So shipping is a purchase and gets its own line, and receipt_005 says so. The discount is not a line item, and it is printed TWICE - once as 'Order discount' and again as 'TOTAL SAVINGS 15.30' - so subtracting it both times lands on 136.40. 'Including 26.32 in taxes' is tax information, not a purchase, and 26.32 reads like a plausible line amount. MERCHANT AND DATE ARE DELIBERATELY NOT SCORED: the screenshot prints neither. The word Moonchild appears only inside the product names, so calling it the merchant is an inference rather than a reading, and there is no date anywhere - a case that must not invent one. Both are worth an owner decision before either is asserted here. Quantity is rendered as a small circled badge overlaid on each product thumbnail, visually detached from the row text, and 'One Size' beneath each name is a variant, not a quantity. Categories are unscored: pilates and fitness equipment fit none of the seeded slugs well - health is about medical, fun is vague - so a 'sport' proposal would be reasonable but is not asserted."
+}

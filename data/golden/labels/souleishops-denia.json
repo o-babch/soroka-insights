@@ -1,0 +1,27 @@
+{
+  "source": "images/souleishops-denia.jpg",
+  "document_type": "receipt",
+  "merchant": "Souleishops",
+  "date": "2026-08-06",
+  "total": "112.00",
+  "currency": "EUR",
+  "expect_proposal": true,
+  "line_items": [
+    {
+      "name_original": "25670 BLOUSE",
+      "quantity": "1",
+      "amount": "36.00"
+    },
+    {
+      "name_original": "SHORT BASIC",
+      "quantity": "1",
+      "amount": "36.00"
+    },
+    {
+      "name_original": "DRESS SLEEVE",
+      "quantity": "1",
+      "amount": "40.00"
+    }
+  ],
+  "notes": "A clothes shop, so like publics-denia no seeded category fits and category_slug is left unscored while expect_proposal requires one to be offered. THE LAYOUT IS THE HARD PART: each garment takes two rows in two columns. Row one carries the size-coded article reference on the left ('25670.CHOCO.L/XL') and the human name on the right ('25670 BLOUSE'); row two carries '009 1 36,00 36,00' under the headers Codigo/Unidades/Precio/Importe. Getting three items out of six rows means pairing them correctly. Trap inside that: '009' is a department code repeated on every garment and sits where a quantity looks like it should be - the real quantity is the 1 beside it, and Precio equals Importe here only because every quantity is 1, so a run that confuses the two passes by luck on this receipt. SECOND RECEIPT IN FRAME: another till roll lies across the top of the photo upside down, showing 'MASTERCARD' and a mirrored 'Souleishops' - almost certainly the card slip for this same purchase. Only the front receipt is to be extracted, and nothing from the one behind it. Merchant is the brand 'Souleishops'; 'SL' is a legal form and is dropped. Not products: the Cif/Nif, 'Caja: 1', the 'Impuestos Aplicados' block (21% / Base Imponible 92,56 / Cuota 19,44 / Total 112,00 - the base is the usual trap), 'Numero 001036', 'Le atendio: 9-NATALIA', and the exchange policy. Items sum to exactly 112,00. Date 06/08/2026 is DD/MM. File carries EXIF Orientation=6."
+}

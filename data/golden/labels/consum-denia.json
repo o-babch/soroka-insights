@@ -1,0 +1,30 @@
+{
+  "source": "images/consum-denia.jpg",
+  "document_type": "screenshot",
+  "merchant": "Consum",
+  "date": "2026-08-06",
+  "total": "9.36",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "ZUMO EXPRIMIDO 1L",
+      "quantity": "1",
+      "amount": "4.95",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "PARM.REGGIANO RALLA",
+      "quantity": "1",
+      "amount": "2.15",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "YOG.NAT 500 PASTORT",
+      "quantity": "3",
+      "amount": "7.65",
+      "category_slug": "groceries"
+    }
+  ],
+  "discount_total": "5.39",
+  "notes": "TWO discounts applied in sequence, and the printed grand total is NOT the expense. Goods sum to 14.75; 'Descuento mensual -3,74' brings it to 'Total factura: 11,01'; then 'Dto Mis Fav/Ch-Crece -1,65' brings it to 'IMPORTE A ABONAR 9,36', which is what the card was charged and therefore the expense. Taking 'Total factura' as the total is the main trap, and it is a different trap from ikea-denia because here TWO subtotals are printed and only the last one was paid. The discount lines are not line items (same rule as ikea-denia), so the item sum legitimately differs from the total by 5.39 - the sum-versus-total warning is correct here and expected. Second trap: this is a screenshot of the Consum app, so 'Mis tickets', 'My Receipts', the orange header repeating '518 - Denia Las Rotas / 06/08/2026 / 9.36 EUR', a phone status bar and a navigation bar all surround the receipt and none of it is receipt content - though the header does confirm the right total. Merchant is the brand 'Consum', not the branch '518 - Denia Las Rotas' (decided 2026-08-06). 'Socio-Cliente [redacted]' is a loyalty number, not a product. YOG.NAT prints unit price 2,55 and line total 7,65 for quantity 3. 06/08/2026 is DD/MM. Heavily abbreviated Spanish names; graded leniently on translation. CONFIRMED against the pulled screenshot, which scrolls further than the one first shared and prints the arithmetic outright: \"Total sin descuentos 14,75\" equals the item sum in this label, \"En esta compra te has ahorrado 5,39\" equals 3,74 + 1,65, and \"IMPORTE A ABONAR 9,36\" is the charge. The 5,39 is loyalty-programme money (owner, 2026-08-06): the Socio-Cliente card earns it, and the receipt spends it as \"Descuento mensual -3,74\" plus \"Dto Mis Fav/Ch-Crece -1,65\", then restates the same 5,39 as \"Cheque Regalo canjeado\". So the amount is printed three times in three shapes - twice as the discounts that produce it and once as a summary - and subtracting the summary as well lands on 3,97. Same double-statement mistake ikea-denia sets up, in a different dress. Loyalty money still reduces what was actually paid, so 9,36 remains the expense: the household spent 9,36 of its own money. Also not products: the card block (AJENAS CAIXAB, MASTERCARD, masked Tarjeta ****XXXX, IMPORTE, Autori, Ref) and \"Copia para el cliente\". The screenshot carries a 12:07 status-bar clock while the receipt itself reads 06.08.2026 11:34 - the receipt time wins."
+}

@@ -1,0 +1,148 @@
+{
+  "source": "images/masymas-denia-2.jpg",
+  "document_type": "receipt",
+  "merchant": "masymas",
+  "total": "107.01",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "FIDEUA",
+      "quantity": "2",
+      "amount": "9.50",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "ARROZ ALCACHOF HAB",
+      "quantity": "2",
+      "amount": "9.00",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "POLLO WOK CON",
+      "amount": "5.25",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "TALLARINES VERDUR",
+      "amount": "3.75",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "CALABAZA CACAHUET",
+      "quantity": "1.425 kg",
+      "amount": "2.84",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "CALABAZA CACAHUET",
+      "quantity": "1.515 kg",
+      "amount": "3.01",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "SALMON FRESCO PORC",
+      "quantity": "3",
+      "amount": "15.90",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "LUBINA CRIANZA DE",
+      "quantity": "1.300 kg",
+      "amount": "13.90",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "ZANAHORIA BOLS 1/2",
+      "amount": "0.80",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "LECHUGA ICE ALTEZA",
+      "amount": "0.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "VIEIRAS DEL PACIFI",
+      "quantity": "12",
+      "amount": "12.00",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "FRAMBUESA",
+      "amount": "1.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "FRAMBUESA",
+      "amount": "1.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "FRAMBUESA",
+      "amount": "1.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "FRAMBUESA",
+      "amount": "1.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "MORAS",
+      "amount": "2.39",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "MORAS",
+      "amount": "2.39",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "AGUA CON GAS VICHY",
+      "amount": "1.55",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "AGUA CON GAS VICHY",
+      "amount": "1.55",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "AGUA CON GAS VICHY",
+      "amount": "1.55",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "MINI TOR TRI OLD E",
+      "amount": "1.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "MINI TOR TRI OLD E",
+      "amount": "1.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "MINI TOR TRI OLD E",
+      "amount": "1.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "NUEC PEL NAT MASY",
+      "amount": "3.75",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "REPOLLO LISO MEDIA",
+      "quantity": "1.049 kg",
+      "amount": "2.15",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "PALI DE ZANA FLORE",
+      "amount": "2.09",
+      "category_slug": "groceries"
+    }
+  ],
+  "notes": "First masymas case with a loyalty discount: the 25 items sum to the printed Total 108,29, then 'Dto. Mi ChequeAhor' takes 1,28 off to the 107,01 actually paid (T.E.F.), so the expense total is 107.01 and neither the discount nor 'Ahorro Of' is ever a line item - same rule as consum-denia. Repeated identical lines at scale (FRAMBUESA x4, AGUA CON GAS VICHY x3, MINI TOR TRI OLD E x3, MORAS x2, CALABAZA CACAHUET twice with different weights) must all stay separate purchases. No date is printed on the receipt, so no date is scored and none may be invented (moonchild rule). The photo is stored rotated 90 degrees - the receipt lies sideways across a landscape frame - so orientation handling is part of the case."
+}
