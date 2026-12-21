@@ -1,0 +1,44 @@
+[project]
+name = "soroka-insights"
+version = "0.1.0"
+description = "AI lab for the Soroka expense app: receipt extraction, retrieval, agents, evals."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Oleksii Babchenko" }]
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.24.0",
+    "fastapi>=0.168.4",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-multipart>=0.0.37",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "httpx2>=2.18.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]
