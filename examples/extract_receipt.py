@@ -1,6 +1,6 @@
 """Render a synthetic receipt, send it to the running API, compare with the truth.
 
-docker compose up -d api
+uv run uvicorn soroka_insights.main:app --factory   (or: docker compose up -d api)
 uv run python examples/extract_receipt.py --seed 3
 """
 
@@ -46,7 +46,7 @@ def main() -> None:
     except TimeoutError:
         sys.exit("API did not answer within 120 seconds.")
     except urllib.error.URLError as error:
-        sys.exit(f"API not reachable at {args.url}: {error.reason}. Is the container running?")
+        sys.exit(f"API not reachable at {args.url}: {error.reason}. Is the API running?")
 
     expected = {(i.description, i.total) for i in truth.items}
     returned = {(i["description"], Decimal(i["total"])) for i in got["items"]}

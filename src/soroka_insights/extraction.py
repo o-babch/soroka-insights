@@ -36,7 +36,7 @@ class ClaudeReceiptExtractor:
         client: AsyncAnthropic,
         model: str,
         effort: Effort = "low",
-        fallbacks: bool = True,
+        fallbacks: bool = False,
     ):
         self._client = client
         self._model = model

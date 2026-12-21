@@ -22,21 +22,38 @@ def test_settings_reject_unknown_effort(monkeypatch):
     monkeypatch.setenv("SOROKA_EFFORT", "medum")
 
     with pytest.raises(ValidationError):
-        Settings()
+        Settings(_env_file=None)
 
 
-def test_settings_turn_fallbacks_off(monkeypatch):
-    monkeypatch.setenv("SOROKA_FALLBACKS", "false")
-
-    assert Settings().fallbacks is False
-
-
-def test_build_app_fails_fast_without_credentials(monkeypatch):
-    for name in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_PROFILE"):
+def test_settings_default_to_haiku_without_fallbacks(monkeypatch):
+    for name in ("SOROKA_MODEL", "SOROKA_FALLBACKS"):
         monkeypatch.delenv(name, raising=False)
+
+    settings = Settings(_env_file=None)
+
+    assert settings.model == "claude-haiku-5-5"
+    assert settings.fallbacks is False
+
+
+def test_settings_turn_fallbacks_on(monkeypatch):
+    monkeypatch.setenv("SOROKA_FALLBACKS", "true")
+
+    assert Settings(_env_file=None).fallbacks is True
+
+
+def test_build_app_fails_fast_without_credentials(tmp_path, monkeypatch):
+    for name in (
+        "ANTHROPIC_API_KEY",
+        "ANTHROPIC_AUTH_TOKEN",
+        "ANTHROPIC_PROFILE",
+        "ANTHROPIC_CONFIG_DIR",
+        "XDG_CONFIG_HOME",
+    ):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setenv("HOME", str(tmp_path))
     client = AsyncAnthropic()
 
-    with pytest.raises(RuntimeError, match="ANTHROPIC_API_KEY"):
+    with pytest.raises(RuntimeError, match="ant auth login.*ANTHROPIC_API_KEY"):
         build_app(Settings(_env_file=None), client=client)
 
 
