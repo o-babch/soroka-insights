@@ -23,20 +23,22 @@ uv sync
 uv run pytest
 ```
 
-Create `.env` with your key (never commit it):
+Sign in with the [ant CLI](https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart)
+and run the API on your machine:
 
 ```sh
-ANTHROPIC_API_KEY=...
-SOROKA_MODEL=claude-opus-5-5
-SOROKA_EFFORT=low
+ant auth login
+uv run uvicorn soroka_insights.main:app --factory
 ```
 
-Then start the API and send it a synthetic receipt:
+Then, in a second terminal, send it a synthetic receipt:
 
 ```sh
-docker compose up -d --build api
 uv run python examples/extract_receipt.py --seed 3
 ```
+
+Docker cannot see the `ant` sign-in. To run in Docker instead, put `ANTHROPIC_API_KEY=...` in
+`.env` (never commit it) and run `docker compose up -d --build api`.
 
 The example renders a receipt image from a known `Receipt`, posts it to `/extract` and compares the
 answer with the truth.
@@ -51,8 +53,11 @@ answer with the truth.
   API errors to 502. Every failure is logged with its cause.
 - `/extract` has no authentication yet and every call costs API tokens. Compose publishes it on
   127.0.0.1 only; auth and rate limits come with the AWS deploy in week 11.
-- Server-side refusal fallbacks are on by default; set `SOROKA_FALLBACKS=false` for a model
-  that does not support them.
+- The default model is Claude Haiku 5.5 at effort `low`. On seeds 1-10, Haiku 5.5 at `low` and
+  Opus 5.5 at `low` and `medium` all matched every total and item. Haiku 5.5 lists at $0.10 / $0.50
+  per million input / output tokens, Opus 5.5 at $4 / $20. Set `SOROKA_MODEL` and `SOROKA_EFFORT` to compare on harder receipts.
+- Haiku has no server-side refusal fallback, so fallbacks are off by default. Set
+  `SOROKA_FALLBACKS=true` with a model that supports them (Opus 5.5, Sonnet 5.5).
 - Synthetic data is seeded: the same seed gives the same expenses and receipts, so eval
   results stay comparable between runs.
 

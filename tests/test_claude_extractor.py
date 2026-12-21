@@ -47,18 +47,18 @@ def message(text, stop_reason="end_turn", category=None):
 
 async def test_sends_image_and_schema_and_returns_receipt():
     client, messages = fake_client(message(RECEIPT.model_dump_json()))
-    extractor = ClaudeReceiptExtractor(client, model="claude-opus-5-5")
+    extractor = ClaudeReceiptExtractor(client, model="claude-haiku-5-5")
 
     result = await extractor.extract(b"img-bytes", "image/png")
 
     assert result == RECEIPT
-    assert messages.kwargs["model"] == "claude-opus-5-5"
+    assert messages.kwargs["model"] == "claude-haiku-5-5"
     assert messages.kwargs["output_config"] == {
         "effort": "low",
         "format": {"type": "json_schema", "schema": transform_schema(Receipt)},
     }
-    assert messages.kwargs["fallbacks"] == "default"
-    assert messages.kwargs["betas"] == ["server-side-fallback-2026-07-01"]
+    assert "fallbacks" not in messages.kwargs
+    assert "betas" not in messages.kwargs
     image_block = messages.kwargs["messages"][0]["content"][0]
     assert image_block["source"] == {
         "type": "base64",
@@ -67,13 +67,13 @@ async def test_sends_image_and_schema_and_returns_receipt():
     }
 
 
-async def test_fallbacks_can_be_turned_off():
+async def test_fallbacks_can_be_turned_on():
     client, messages = fake_client(message(RECEIPT.model_dump_json()))
 
-    await ClaudeReceiptExtractor(client, model="m", fallbacks=False).extract(b"x", "image/png")
+    await ClaudeReceiptExtractor(client, model="m", fallbacks=True).extract(b"x", "image/png")
 
-    assert "fallbacks" not in messages.kwargs
-    assert "betas" not in messages.kwargs
+    assert messages.kwargs["fallbacks"] == "default"
+    assert messages.kwargs["betas"] == ["server-side-fallback-2026-07-01"]
 
 
 async def test_refusal_with_text_raises_refused():
