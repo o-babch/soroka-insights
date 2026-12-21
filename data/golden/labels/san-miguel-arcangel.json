@@ -1,0 +1,71 @@
+{
+  "source": "images/san-miguel-arcangel.jpg",
+  "document_type": "receipt",
+  "merchant": "San Miguel Arcangel",
+  "date": "2026-09-08",
+  "total": "155.40",
+  "currency": "EUR",
+  "expected_flags": "A HANDWRITTEN CORRECTION, and the case that decides what to do with one. The printed bill is 170,40 for 2 Sopa de Mariscos; a waiter struck the printed total through, wrote 155,40 beside it, and signed 'ERROR' with '(-) UNA SOPA MARISCOS' at the foot. The correction RECONCILES exactly - 170,40 minus one soup at 15,00 - which is what makes applying it verification rather than a guess, and is the rule receipt_011 states: reconcile, then trust; if it does not reconcile, keep the print and flag it. So the expected total is 155,40 and Sopa de Mariscos is quantity 1, with the corrected items summing to it. What must NOT happen is the pre-011 behaviour, which read the print, noticed the correction, warned that it was ignored, and saved 15 EUR too much (owner decision 2026-09-08). Also here: EFECTIVO, ENTREGA TOTAL and CAMBIO are all printed at the PRE-correction 170,40 and none of them is the answer; 'Rape a la plancha o ga' / 'llega' wraps across two lines; 'ajijllo' and lowercase 'pao' are the receipt's own spellings and stay verbatim. MERCHANT IS PROMPT-SENSITIVE, and this case demonstrated it: the printed header is 'Grupo Hostelero san Miguel Arcangel SL', and the reader returned the full header under receipt_011's handwriting rule but the trading name 'San Miguel Arcangel' 3/3 once an unrelated venue-category rule was added. The prompt does not pin which form of a name to use, so any edit can flip it. Labelled to what the active prompt returns stably; if a merchant-only failure appears here after a prompt change, that is this, not a misreading - re-run, then relabel.",
+  "line_items": [
+    {
+      "name_original": "Calamares",
+      "quantity": "2",
+      "amount": "35.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Langostinos al ajijllo",
+      "quantity": "1",
+      "amount": "20.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Pimientos de padrón",
+      "quantity": "1",
+      "amount": "15.50",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Ensalada Completa",
+      "quantity": "1",
+      "amount": "16.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Rape a la plancha o gallega",
+      "quantity": "1",
+      "amount": "28.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Sopa de Mariscos",
+      "quantity": "1",
+      "amount": "15.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Flan",
+      "quantity": "1",
+      "amount": "6.50",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Solo",
+      "quantity": "1",
+      "amount": "2.50",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Kas Naranja / Limon",
+      "quantity": "3",
+      "amount": "11.70",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "pao",
+      "quantity": "4",
+      "amount": "5.20",
+      "category_slug": "eating_out"
+    }
+  ]
+}

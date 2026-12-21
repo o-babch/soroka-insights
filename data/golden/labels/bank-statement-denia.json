@@ -1,0 +1,24 @@
+{
+  "source": "images/bank-statement-denia.jpg",
+  "document_type": "screenshot",
+  "merchant": "All Good House",
+  "date": "2026-08-28",
+  "total": null,
+  "currency": "EUR",
+  "expected_flags": "A bank app's transaction list, not a receipt: TWO separate card purchases at one merchant, so there is no overall total and none may be invented (warn instead). The merchant is readable only inside the description line. 'Payment consolidation: 05 Sept 2026' is a settlement date, not the purchase date - the purchase date is the 'Today, 28 Aug' heading. Nothing says what was bought, so every category stays null (or 'other'): a merchant's name does not reveal its trade, and prompt 008 answered a confident 'home' here, which is the case this covers (owner: 'definitely not home').",
+  "expense_category_slug": null,
+  "line_items": [
+    {
+      "name_original": "Compra Tarjeta Debito ****XXXX En All Good House Denia Es",
+      "quantity": null,
+      "amount": "13.70",
+      "category_slug": null
+    },
+    {
+      "name_original": "Compra Tarjeta Debito ****XXXX En All Good House Denia Es",
+      "quantity": null,
+      "amount": "24.70",
+      "category_slug": null
+    }
+  ]
+}

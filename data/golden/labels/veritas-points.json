@@ -1,0 +1,27 @@
+{
+  "source": "images/veritas-points.jpg",
+  "document_type": "screenshot",
+  "merchant": "Veritas",
+  "merchant_also": [
+    "Ecoveritas"
+  ],
+  "date": null,
+  "total": "2.83",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "Cacao Inst c/Leche",
+      "quantity": "1.000",
+      "amount": "1.85",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Cookie cacahuete 70g ECO",
+      "quantity": "1.000",
+      "amount": "2.45",
+      "category_slug": "groceries"
+    }
+  ],
+  "discount_total": "1.47",
+  "notes": "Veritas app screenshot, sent for review 2026-09-24. 1.47 of the 4.30 due was paid in ecos points (VALE 1.47, and 'P1 Canjeo ecos 1.47' / 'VALE 1.47' under Promociones aplicadas - one redemption named twice, TOTAL PROMOCIONES 2.94 counts it twice). The owner decided a points redemption is a discount: total 2.83, what the card (TEF) paid. receipt_013 answered 4.30 with no discount. No purchase date is printed. Merchant: the screenshot prints only veritas; Ecoveritas, the chain's older name, is also accepted (owner, 2026-11-16)."
+}

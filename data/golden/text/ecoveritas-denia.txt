@@ -1,0 +1,212 @@
+           Ecoveritas, S.A. (CIF: A62772629)
+
+           Av. Costa Blanca, 4, Local 1 03760
+
+
+
+Factura simplificada:2026/T60520/00038775
+
+
+
+Articulo                            Cant    PVP   Impte
+
+-------------------------------------------------------
+
+Guisantes 230g ECO                 1.000   2.09    2.09
+
+Maíz Dulce 230g ECO                1.000   2.15    2.15
+
+Tomate frito 340g ECO              1.000   2.45    2.45
+
+Azukis cocidos 400g ECO            1.000   3.49    3.49
+
+Sardinillas 85g ECO                1.000   2.85    2.85
+
+Sardinillas 85g ECO                1.000   2.85    2.85
+
+Limón malla 1kg ECO                1.000   4.45    4.45
+
+Aceite oliva 100% arb. 0,75l ECO   1.000  10.26   10.26
+
+Postre de soja 400g ECO            1.000   3.10    3.10
+
+Azukis cocidos 400g ECO            1.000   3.49    3.49
+
+Postre tipo skyr coc prot 300g EC  1.000   2.79    2.79
+
+Mejillón en escabeche 13/18 69g E  4.000   3.49   13.96
+
+Patatas fritas sin sal 125g ECO    1.000   2.49    2.49
+
+Patatas con aceite oliva 125g ECO  1.000   2.95    2.95
+
+Barrita proteinas 45g ECO          6.000   2.59   15.54
+
+Rabanitos germinados 50g ECO       2.000   2.80    5.60
+
+Guisante germinado 50g ECO         2.000   2.80    5.60
+
+Canónigos 70g ECO                  1.000   2.87    2.87
+
+Anacardo 1kg ECO                   1.000  22.79   22.79
+
+Almendras piel 1kg ECO             1.000  20.95   20.95
+
+Higado pollo ECO                   0.435  14.90    6.48
+
+ESCALOPE DE PAVO ECORGANIC ECO     1.510  24.60   37.15
+
+Estofado de ternera ECO            1.320  20.50   27.06
+
+Pechuga pollo al vacío PK ECO      2.035  21.63   44.02
+
+Aguacate malla 400g ECO            5.000   3.65   18.25
+
+Uva blanca ECO Granel              0.670   6.25    4.19
+
+Nectarina Granel ECO               1.774   6.25   11.09
+
+Pimiento California Rojo Granel E  0.665   4.95    3.29
+
+Pepino francés Granel ECO          0.599   3.39    2.03
+
+Uva color ECO Granel               0.661   6.25    4.13
+
+Col Kale manojo 300g ECO           1.000   2.90    2.90
+
+Chips de garbanzo 70g ECO          3.000   2.19    6.57
+
+Colutorio de coco 500ml ECO        1.000  11.84   11.84
+
+Cookie choco cacao 66g ECO         3.000   2.45    7.35
+
+Cookie choco cacao 66g ECO        -3.000   2.45   -7.35
+
+Chusco largo rústico 640g ECO      1.000   3.75    3.75
+
+Café leche vaca                    1.000   1.75    1.75
+
+Cacao Inst c/Leche                 1.000   1.85    1.85
+
+Cookie cacahuete 70g ECO           1.000   2.45    2.45
+
+Cookie choco cacao 66g ECO         1.000   2.45    2.45
+
+
+
+                                   SUBTOTAL:     323.97
+
+                              TOTAL A PAGAR:     323.97
+
+                                             ----------
+
+                                       VALE:       1.30
+
+                                        TEF:     322.67
+
+
+
+      OPERACION CONTACTLESS
+
+
+
+Comercio: 014578629      Terminal:    2
+
+Tarjeta:  ************XXXX
+
+Operacion: VENTA
+
+Aut.: XXXXXX          Pedido:    56959
+
+RTS: XXXXXXXXXXXXXXXXXXXXXXXX
+
+Aplicacion: A0000000041010
+
+N.Trans: 000056
+
+TVR: 0020008001
+
+OPERACION AUT MOVIL. FIRMA NO NECESARIA.
+
+
+
+                                 A DEVOLVER:       0.00
+
+(Impuestos incluidos)
+
+Tipo       Base    Cuota      Total
+
+-------------------------------------------------------
+
+4.00%    117.45     4.70     122.15
+
+10.00%   172.71    17.27     189.98
+
+21.00%     9.79     2.05      11.84
+
+
+
+Promociones aplicadas
+
+-------------------------------------------------------
+
+P9235 Descuento -15% Postre tipo skyr coc pro      0,56
+
+P3882 Promo 30%                                   18,86
+
+P1 Canjeo ecos                                     1,30
+
+VALE                                               1.30
+
+
+
+                         TOTAL PROMOCIONES:       22,02
+
+
+
+Le atendio: VERONICA                10/08/26 1:40:48 PM
+
+T605201786362048440
+Tarjeta cliente: XXXXXXXXXXXXX
+
+                Has acumulado 3226 ECOs.
+
+               Gracias por tu confianza.
+
+           Ecoveritas, S.A. (CIF: A62772629)
+
+           Av. Costa Blanca, 4, Local 1 03760
+
+
+
+Factura simplificada: 2026/T60520/00038775
+
+10/08/26 1:40:48 PM          TEF: 322.67
+
+
+
+      OPERACION CONTACTLESS
+
+
+
+Comercio: 014578629      Terminal:    2
+
+Tarjeta:  ************XXXX
+
+Operacion: VENTA
+
+Aut.: XXXXXX          Pedido:    56959
+
+RTS: XXXXXXXXXXXXXXXXXXXXXXXX
+
+Aplicacion: A0000000041010
+
+N.Trans: 000056
+
+TVR: 0020008001
+
+OPERACION AUT MOVIL. FIRMA NO NECESARIA.
+
+
+
+      Copia para el establecimiento

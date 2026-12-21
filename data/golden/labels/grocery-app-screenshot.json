@@ -1,0 +1,15 @@
+{
+  "source": "images/grocery-app-screenshot.jpg",
+  "document_type": "screenshot",
+  "merchant": null,
+  "date": null,
+  "total": null,
+  "currency": "EUR",
+  "expected_flags": "No total, no merchant, no date visible - these must come back null with low confidence, never invented. Duplicate Agua mineral lines stay separate.",
+  "line_items": [
+    { "name_original": "Agua mineral con gas 1l", "quantity": "1", "amount": "1.69", "category_slug": "groceries" },
+    { "name_original": "Agua mineral con gas 1l", "quantity": "1", "amount": "1.69", "category_slug": "groceries" },
+    { "name_original": "Pechuga de Pavo al Vacio ECO", "quantity": "1.655", "amount": "71.99", "category_slug": "groceries" },
+    { "name_original": "Platano de Canarias Granel ECO", "quantity": "0.851", "amount": "3.36", "category_slug": "groceries" }
+  ]
+}

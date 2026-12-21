@@ -1,0 +1,21 @@
+{
+  "source": "images/publics-denia.jpg",
+  "document_type": "receipt",
+  "merchant": "Librería Publics",
+  "date": "2026-08-06",
+  "total": "31.00",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "PAPEL 500 H. Q-CONNECT D",
+      "quantity": "1",
+      "amount": "20.00"
+    },
+    {
+      "name_original": "PAPEL PACK 125 HOJAS CLA",
+      "quantity": "1",
+      "amount": "11.00"
+    }
+  ],
+  "notes": "A stationery shop, and the first case with no plausible category in the seeded set at all - paper belongs to none of groceries/eating_out/transport/home/health/kids/fun/other. So category_slug is deliberately left unscored (any closest guess is defensible) while expect_proposal requires the model to offer a new category, which is the behaviour decided 2026-08-06. THE MAIN TRAP is the tax row: 'Base IVA C. IVA' over '25,62 21,00 5,38' puts a VAT *rate* (21,00) in the middle of two money values, and 21,00 reads exactly like a line amount on a receipt whose items are 20,00 and 11,00. Nothing there is a purchase: 25,62 + 5,38 = 31,00 is the same total decomposed. Merchant is the shop name 'Librería Publics' from the header, not the legal entity 'Publics 2016, S.L.' printed under it. 'Cliente: 999999 - CLIENTE DE CONTADO' is a walk-in customer placeholder, not a product; so are the ticket number, Refer., 'Le atendió: Pili' and the returns policy paragraph. Quantity comes FIRST on the line ('1 PAPEL 500 H...'), before the description, which is the opposite of most cases here. Items sum to exactly 31,00, so there should be no sum-versus-total warning. Date 06/08/2026 is DD/MM. Photographed at an angle on a black rubber gym plate, and the file carries EXIF Orientation=8, so the stored pixels are sideways. PROPOSAL NOT ASSERTED (revised 2026-08-06): this label first demanded a proposed new category and the model declined, filing paper under an existing slug instead. That demand was my assumption, not a decision - the owner's call covered musical instruments, where fun is plainly a poor fit. Paper arguably belongs in other, which exists for exactly that, and forcing a proposal for every shop whose goods lack a slug would mean proposing on nearly every receipt. souleishops-denia still asserts one and passes, so the behaviour is not lost from the set. Whether stationery deserves its own category is an open owner question."
+}

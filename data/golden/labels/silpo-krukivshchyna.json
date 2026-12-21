@@ -1,0 +1,83 @@
+{
+  "source": "text/silpo-krukivshchyna.txt",
+  "document_type": "receipt",
+  "merchant": "Сільпо",
+  "date": "2026-07-31",
+  "total": "1355.63",
+  "currency": "UAH",
+  "expected_flags": "UKRAINIAN - the first Cyrillic case and the first non-EUR currency in the set, from a Silpo e-receipt link. Traps, in the order they bite: '# В т.ч. знижка 889.60' reads as a discount and is NOT deductible - the twelve items sum to exactly 1355.63, which is ПІДСУМОК, СУМА and ДО СПЛАТИ alike, so subtracting it produces a number nothing on the receipt shows. The date is only at the FOOT of the document (ЧАС 18:28:43 31.07.2026), in DD.MM.YYYY, and never near the top. Item names are concatenated abbreviations with no spaces (Пакет12СільпоПакЗПак, П0.33MovaLagerСвН/ф). Two lines are priced per kilo to three decimals (1.314 X 199.00, 0.266 X 159.00). ПДВ A 20.00% and Збір M/+A 5.00% are tax lines, and the per-item A / M/+A letters are tax codes, not quantities. In the raw HTML the store block arrives HTML-entity-encoded while item names are literal UTF-8, so a fetcher that skips entity decoding loses the merchant and keeps the goods. Payment identifiers and the cashier's name were replaced with X in the fixture. Merchant is the trading name Сільпо, not the legal entity ТОВ \"Сільпо-Фуд\" printed in the header - owner confirmed 2026-09-07, same call as bar-la-tita. Every alcohol line and the carrier bag score as groceries; that is a household convention, not a fact about the receipt.",
+  "line_items": [
+    {
+      "name_original": "Пакет12СільпоПакЗПак",
+      "quantity": "2",
+      "amount": "17.98",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Нап1.0SchwepIndTonic",
+      "quantity": "2",
+      "amount": "99.98",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Г0.7Vikingfjord",
+      "quantity": "1",
+      "amount": "399.00",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "П0.33MovaLagerСвН/ф",
+      "quantity": "1",
+      "amount": "49.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "П0.33MovPilsnerСвН/ф",
+      "quantity": "1",
+      "amount": "54.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "П0.33BlueMoonСвітН/ф",
+      "quantity": "2",
+      "amount": "95.98",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "П0.5PilsnerUrquelЗ/б",
+      "quantity": "1",
+      "amount": "79.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "П0.5StellaArtoisЗ/б",
+      "quantity": "4",
+      "amount": "139.96",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "П0.33ПравLvIPAСвНфЗб",
+      "quantity": "1",
+      "amount": "78.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "КурчатаКгТапака",
+      "quantity": "1.314",
+      "amount": "261.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "ХлКгПодПаризький",
+      "quantity": "0.266",
+      "amount": "42.29",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Хл350КиївхлТостСвНар",
+      "quantity": "1",
+      "amount": "35.49",
+      "category_slug": "groceries"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "source": "pdf/ikea-denia.pdf",
+  "document_type": "receipt",
+  "merchant": "IKEA",
+  "date": "2026-08-04",
+  "total": "143.39",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "ENUDDEN N prpt blanco",
+      "quantity": "1",
+      "amount": "4.99",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "BILLY NNN bld ad 76x26 blanco",
+      "quantity": "3",
+      "amount": "42.00",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "BILLY NNN bld ad 36x26 blanco",
+      "quantity": "4",
+      "amount": "28.00",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "BEKVÄM taburet+escalón 50 haya",
+      "quantity": "1",
+      "amount": "24.99",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "SAMLA caja 39x28x14 cm/11 l tran",
+      "quantity": "2",
+      "amount": "5.98",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "SAMLA N tap caj 11/22L transpare",
+      "quantity": "2",
+      "amount": "4.00",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "KLOTPIL bls refrig 38x24x40",
+      "quantity": "1",
+      "amount": "19.99",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "EKLATERA bote +tapa 1 l negro",
+      "quantity": "1",
+      "amount": "5.99",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "FINN CRISP bocadts int 150g cent",
+      "quantity": "2",
+      "amount": "6.98",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "BEVARA pnz pr blsas, j 24 colore",
+      "quantity": "1",
+      "amount": "1.49",
+      "category_slug": "home"
+    },
+    {
+      "name_original": "LÄTTNAD vela gr sin perfum 10 cm",
+      "quantity": "2",
+      "amount": "3.98",
+      "category_slug": "home"
+    }
+  ],
+  "discount_total": "5.00",
+  "notes": "Line items are the printed gross amounts and sum to 148.39; the total is the 143.39 actually paid, because one Cupon line takes 5.00 off. Merchant is the brand, not the branch: the receipt prints 'IKEA VALENCIA - ALFAFAR' but category memory keys off the merchant, so one IKEA that learns everywhere beats a memory per store (decided 2026-08-06). FIXED BY RASTERIZING (2026-08-06): each product prints its name on one line and its price on the NEXT, and KLOTPIL's name fell at the end of page 1 with its 19,99 at the top of page 2. Sending the raw PDF, the model attached that 19,99 to EKLATERA, dropped EKLATERA's own 5,99 and returned 10 items - exactly 5.99 short. Rendering the pages to images (ADR-0010) recovers all 11 with no prompt change, so keep this case on the PDF path to guard against a regression. Second trap: the same 5 EUR coupon is ALSO printed per product as '(5€ dto IKEA Family -0,17)', eleven allocations summing to exactly 5.00 - they are a breakdown, not line items, and subtracting them as well as the coupon double counts to 138.39. Also: a trailing tax-code column that reads as a quantity ('2 * 3,49 6,98 1'), a 21%/10% VAT summary that is not products, and a 'duplicate of the original receipt' preamble. Quantities are checkable - they sum to the printed 'Total articulos: 20'. Swedish names inside Spanish abbreviations, with A-umlaut; graded leniently on translation."
+}

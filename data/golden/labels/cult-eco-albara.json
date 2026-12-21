@@ -1,0 +1,73 @@
+{
+  "source": "images/cult-eco-albara.jpg",
+  "text_source": "text/cult-eco-albara.txt",
+  "document_type": "invoice",
+  "merchant": "cult-eco pego",
+  "date": "2026-07-23",
+  "total": "100.53",
+  "currency": "EUR",
+  "language_note": "Valenciano - xerri, pebrera rotja, melo dalger are not Spanish; translations must still land",
+  "line_items": [
+    {
+      "name_original": "xerri",
+      "quantity": "0.5",
+      "amount": "3.00",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "pepino",
+      "quantity": "0.615",
+      "amount": "2.15",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "pebrera rotja",
+      "quantity": "0.73",
+      "amount": "3.29",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "melocoto",
+      "quantity": "0.84",
+      "amount": "5.04",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "paraguaio",
+      "quantity": "2.025",
+      "amount": "12.15",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "melo blabnc",
+      "quantity": "2.03",
+      "amount": "8.12",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "melo dalger",
+      "quantity": "16.6",
+      "amount": "24.90",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "brocoli",
+      "quantity": "0.64",
+      "amount": "2.88",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "arandanos",
+      "quantity": "1",
+      "amount": "26.00",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "ous",
+      "quantity": "2",
+      "amount": "13.00",
+      "category_slug": "groceries"
+    }
+  ],
+  "notes": "Merchant drops the legal form: 'sc' (societat civil) is not part of how anyone names the shop, same rule that drops 'SL' from Edartal SL and 'SUPERMERCADOS' from masymas (decided 2026-08-06)."
+}

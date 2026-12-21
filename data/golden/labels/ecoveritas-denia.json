@@ -1,0 +1,242 @@
+{
+  "source": "text/ecoveritas-denia.txt",
+  "text_source": "text/ecoveritas-denia.txt",
+  "document_type": "receipt",
+  "merchant": "ecoveritas",
+  "date": "2026-08-10",
+  "total": "322.67",
+  "currency": "EUR",
+  "language_note": "Since receipt_014 (2026-09-24, owner decision): the 1.30 VALE is a redemption of ecos points - 'Canjeo ecos 1.30' under Promociones aplicadas - so it is ONE discount and the total is 322.67, what the card paid. Before that the case expected 323.97. Spanish till roll. The case exists for three things a real extraction got wrong on 2026-08-10: TEF 322.67 is a CARD TENDER after a 1.30 voucher, not the total (TOTAL A PAGAR 323.97 is); the -3.000/-7.35 line is a void of the 3.000/7.35 cookie line above it - since 2026-11-11 the value pass removes both (void_lines_removed), so neither is expected and the items still reconcile, while dropping only the void would put them 7.35 over; and 'Promociones aplicadas' summarises savings the printed prices already carry, so discounts must be EMPTY - the lines sum to 323.97 exactly.",
+  "discounts": [],
+  "discount_total": "1.30",
+  "line_items": [
+    {
+      "name_original": "Guisantes 230g ECO",
+      "quantity": "1.000",
+      "amount": "2.09",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Maíz Dulce 230g ECO",
+      "quantity": "1.000",
+      "amount": "2.15",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Tomate frito 340g ECO",
+      "quantity": "1.000",
+      "amount": "2.45",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Azukis cocidos 400g ECO",
+      "quantity": "1.000",
+      "amount": "3.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Sardinillas 85g ECO",
+      "quantity": "1.000",
+      "amount": "2.85",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Sardinillas 85g ECO",
+      "quantity": "1.000",
+      "amount": "2.85",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Limón malla 1kg ECO",
+      "quantity": "1.000",
+      "amount": "4.45",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Aceite oliva 100% arb. 0,75l ECO",
+      "quantity": "1.000",
+      "amount": "10.26",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Postre de soja 400g ECO",
+      "quantity": "1.000",
+      "amount": "3.10",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Azukis cocidos 400g ECO",
+      "quantity": "1.000",
+      "amount": "3.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Postre tipo skyr coc prot 300g EC",
+      "quantity": "1.000",
+      "amount": "2.79",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Mejillón en escabeche 13/18 69g E",
+      "quantity": "4.000",
+      "amount": "13.96",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Patatas fritas sin sal 125g ECO",
+      "quantity": "1.000",
+      "amount": "2.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Patatas con aceite oliva 125g ECO",
+      "quantity": "1.000",
+      "amount": "2.95",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Barrita proteinas 45g ECO",
+      "quantity": "6.000",
+      "amount": "15.54",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Rabanitos germinados 50g ECO",
+      "quantity": "2.000",
+      "amount": "5.60",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Guisante germinado 50g ECO",
+      "quantity": "2.000",
+      "amount": "5.60",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Canónigos 70g ECO",
+      "quantity": "1.000",
+      "amount": "2.87",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Anacardo 1kg ECO",
+      "quantity": "1.000",
+      "amount": "22.79",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Almendras piel 1kg ECO",
+      "quantity": "1.000",
+      "amount": "20.95",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Higado pollo ECO",
+      "quantity": "0.435",
+      "amount": "6.48",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "ESCALOPE DE PAVO ECORGANIC ECO",
+      "quantity": "1.510",
+      "amount": "37.15",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Estofado de ternera ECO",
+      "quantity": "1.320",
+      "amount": "27.06",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Pechuga pollo al vacío PK ECO",
+      "quantity": "2.035",
+      "amount": "44.02",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Aguacate malla 400g ECO",
+      "quantity": "5.000",
+      "amount": "18.25",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Uva blanca ECO Granel",
+      "quantity": "0.670",
+      "amount": "4.19",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Nectarina Granel ECO",
+      "quantity": "1.774",
+      "amount": "11.09",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Pimiento California Rojo Granel E",
+      "quantity": "0.665",
+      "amount": "3.29",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Pepino francés Granel ECO",
+      "quantity": "0.599",
+      "amount": "2.03",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Uva color ECO Granel",
+      "quantity": "0.661",
+      "amount": "4.13",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Col Kale manojo 300g ECO",
+      "quantity": "1.000",
+      "amount": "2.90",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Chips de garbanzo 70g ECO",
+      "quantity": "3.000",
+      "amount": "6.57",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Colutorio de coco 500ml ECO",
+      "quantity": "1.000",
+      "amount": "11.84",
+      "category_slug": "health"
+    },
+    {
+      "name_original": "Chusco largo rústico 640g ECO",
+      "quantity": "1.000",
+      "amount": "3.75",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Café leche vaca",
+      "quantity": "1.000",
+      "amount": "1.75",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Cacao Inst c/Leche",
+      "quantity": "1.000",
+      "amount": "1.85",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Cookie cacahuete 70g ECO",
+      "quantity": "1.000",
+      "amount": "2.45",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Cookie choco cacao 66g ECO",
+      "quantity": "1.000",
+      "amount": "2.45",
+      "category_slug": "groceries"
+    }
+  ]
+}

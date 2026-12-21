@@ -1,0 +1,51 @@
+{
+  "source": "images/masymas-denia.jpg",
+  "document_type": "receipt",
+  "merchant": "masymas",
+  "date": "2026-08-02",
+  "total": "73.01",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "DORADA CRIANZA DE",
+      "quantity": "1.385 kg",
+      "amount": "13.64",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "SALMON FRESCO PORC",
+      "quantity": "3",
+      "amount": "15.90",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "AGUACATE BANDEJA U",
+      "amount": "2.60",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "CONO GAL HEL DICAR",
+      "amount": "1.69",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "JAMO CEB IBE LEGAD",
+      "quantity": "0.245 kg",
+      "amount": "13.35",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "JAMO CEB IBE LEGAD",
+      "quantity": "0.240 kg",
+      "amount": "13.08",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "QUES GRU SUI LE GR",
+      "quantity": "0.410 kg",
+      "amount": "12.75",
+      "category_slug": "groceries"
+    }
+  ],
+  "notes": "Two JAMO lines are distinct purchases and must stay separate. Names are abbreviations - translations should expand sensibly (e.g. jamon iberico), graded leniently. Merchant is the brand 'masymas', not 'masymas SUPERMERCADOS' - SUPERMERCADOS is a descriptor under the logo, and the brand rule decided 2026-08-06 keeps category memory unified. The item amounts are checkable: 13.64 + 15.90 + 2.60 + 1.69 + 13.35 + 13.08 + 12.75 = 73.01 exactly, so a run that returns 1.59 for CONO GAL HEL DICAR has misread a digit and the arithmetic is what catches it."
+}

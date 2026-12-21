@@ -1,0 +1,18 @@
+{
+  "source": "text/ninebot-paste.txt",
+  "text_source": "text/ninebot-paste.txt",
+  "document_type": "receipt",
+  "document_type_must_not_be": "other",
+  "merchant": null,
+  "date": null,
+  "total": "479.99",
+  "currency": null,
+  "line_items": [
+    {
+      "name_original": "Ninebot F3 Pro",
+      "quantity": null,
+      "amount": "479.99"
+    }
+  ],
+  "notes": "The paste-capture e2e fixture, verbatim: one product and one price, no shop, no date, no currency. The weekly e2e of 2026-09-28 got 'does not appear to be a receipt' and an empty amount for it under receipt_014, having passed on 2026-09-21 under receipt_013. A person pasting a single line with a price is recording a purchase, and the model must read it as one. No category is scored: an e-scooter is Transport or Fun by taste, and the model says Fun four times in five."
+}

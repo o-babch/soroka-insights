@@ -1,0 +1,41 @@
+{
+  "source": "images/consum-las-rotas.jpg",
+  "document_type": "screenshot",
+  "merchant": "Consum",
+  "date": "2026-08-07",
+  "total": "16.32",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "ZUMO EXPRIMIDO 1L",
+      "quantity": "1",
+      "amount": "4.95",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "PLATANO CANARIO IGP",
+      "quantity": "1",
+      "amount": "3.54",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "POLO MANDAR.X6 CON",
+      "quantity": "1",
+      "amount": "1.85",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "SMOOTHIE FRESA 4X60",
+      "quantity": "1",
+      "amount": "2.99",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "SMOOTHIE MANGO 4X60",
+      "quantity": "1",
+      "amount": "2.99",
+      "category_slug": "groceries"
+    }
+  ],
+  "notes": "A Consum till receipt inside the shop's own app, so the capture is a screenshot with app chrome around it - the orange 'Mis Tickets' header, the store name and the total repeated as a card above the receipt itself. Nothing from the chrome is part of the expense. Unlike consum-denia this one has NO loyalty points and NO discount: the five items sum to exactly 16,32 and that is what was charged, so it is the control case that proves the discount handling only fires when a receipt actually has one. NOT PURCHASES: 'Socio-Cliente [redacted]' is a membership number that sits where an item would, 'Total factura', 'IMPORTE A ABONAR', 'Tarj. Credito 16,32' (the payment method) and 'Cambio 0,00' (change due). The abbreviations are heavy - 'POLO MANDAR.X6 CON' is a six-pack of mandarin ice lollies - so the translations are what make this readable, not the original text."
+}

@@ -1,0 +1,47 @@
+{
+  "source": "images/marineta-denia.jpg",
+  "document_type": "receipt",
+  "merchant": "El de la Marineta",
+  "date": "2026-08-06",
+  "total": "40.30",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "Smoothies Natural Green",
+      "quantity": "1",
+      "amount": "6.50",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Smoothies Triple M",
+      "quantity": "2",
+      "amount": "13.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Smoothies Berry Dream",
+      "quantity": "1",
+      "amount": "6.50",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Tomate, bacon, huevo revuelto",
+      "quantity": "1",
+      "amount": "10.50",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Pan (TODO)",
+      "quantity": "1",
+      "amount": "1.00",
+      "category_slug": "eating_out"
+    },
+    {
+      "name_original": "Café con Leche",
+      "quantity": "1",
+      "amount": "2.80",
+      "category_slug": "eating_out"
+    }
+  ],
+  "notes": "First restaurant bill and the first case where a name spans two rows the other way round: the category word ('Smoothies') carries the price on its own row and the actual product name sits on the row BELOW it, so 'Smoothies' + 'Natural Green' is one item and reading them apart yields three nameless 6,50 lines. The quantity line is printed as its own row too ('Smoothies' / '2.0 x 6,50 EUR' 13,00 / 'Triple M'). Six printed price rows sum to exactly 40,30, so the sum check is meaningful and there should be NO sum-versus-total warning. Trap: 'Pan (TODO) +1,00' is written as a modifier with a plus sign and is almost certainly an add-on to the tomate/bacon dish rather than a product of its own - the printed '6 Articulos' only reconciles if Pan is not counted and Triple M counts as two. The label keeps all six printed rows because that is what is legible and it keeps the arithmetic honest; an extraction that folds Pan into the dish at 11,50 is arguably more correct and should be judged, not auto-failed. Also not products: 'Identificador: 6', the waiter name 'Cris', the table '1 - 6', the company block (Edartal Sl, B53702791, address, phone) and the 'IVA 10% Base 36,64 Cuota 3,66' block - the base is a trap like music-denia's Base Imponible. Date prints as '06 ago 2026' with a Spanish month abbreviation, not a numeric format. Photographed on a wooden bill holder at an angle with the receipt curling, so it also exercises real-camera conditions rather than a flat scan. ROTATION: the file carries EXIF Orientation=6, so the stored pixels are sideways and only a decoder that honours EXIF shows it upright. Kept exactly as the phone wrote it, because that is what a real camera capture looks like and it exercises orientation handling end to end - the eval sends raw bytes, while the app re-encodes through expo-image-manipulator first, so the two paths can disagree. If this case fails on unreadable text, check orientation before blaming the prompt."
+}

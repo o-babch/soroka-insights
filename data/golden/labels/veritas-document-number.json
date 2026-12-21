@@ -1,0 +1,177 @@
+{
+  "source": "images/veritas-document-number.jpg",
+  "document_type": "screenshot",
+  "merchant": "Veritas",
+  "merchant_also": [
+    "Ecoveritas"
+  ],
+  "date": null,
+  "total": "110.87",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "name_original": "Aceite oliva 100% arb. 0,751 ECO",
+      "quantity": "1.000",
+      "amount": "10.26",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Combinado pure pat estofado ter 3",
+      "quantity": "1.000",
+      "amount": "4.97",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Combinado pure pat estofado ter 3",
+      "quantity": "1.000",
+      "amount": "4.97",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Combinado pure pat estofado ter 3",
+      "quantity": "1.000",
+      "amount": "4.98",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Estofado de ternera 275g ECO",
+      "quantity": "1.000",
+      "amount": "4.98",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Estofado de ternera 275g ECO",
+      "quantity": "1.000",
+      "amount": "5.95",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Shot jengibre cúrcuma 95ml ECO",
+      "quantity": "1.000",
+      "amount": "2.29",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Shot jengibre 95ml ECO",
+      "quantity": "1.000",
+      "amount": "1.14",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Shot jengibre miel 95ml ECO",
+      "quantity": "1.000",
+      "amount": "2.29",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Shot jengibre cúrcuma 95ml ECO",
+      "quantity": "1.000",
+      "amount": "1.14",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Aguacate malla 400g ECO",
+      "quantity": "1.000",
+      "amount": "3.65",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Aguacate malla 400g ECO",
+      "quantity": "1.000",
+      "amount": "3.65",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Aguacate malla 400g ECO",
+      "quantity": "1.000",
+      "amount": "3.65",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Sardinas en escabeche 84g ECO",
+      "quantity": "1.000",
+      "amount": "2.45",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Sardinas en escabeche 84g ECO",
+      "quantity": "1.000",
+      "amount": "2.45",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Mejillón en escabeche 13/18 69g E",
+      "quantity": "1.000",
+      "amount": "3.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Mejillón en escabeche 13/18 69g E",
+      "quantity": "1.000",
+      "amount": "3.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Mejillón en escabeche 13/18 69g E",
+      "quantity": "1.000",
+      "amount": "3.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Mejillón en escabeche 13/18 69g E",
+      "quantity": "1.000",
+      "amount": "3.49",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Zanahoria Granel ECO",
+      "quantity": "0.444",
+      "amount": "1.06",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Plátano de Canarias Granel ECO",
+      "quantity": "0.730",
+      "amount": "3.25",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Mango lippens deshidratado ECO",
+      "quantity": "0.445",
+      "amount": "11.65",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Garbanzo pedro cocido 400g ECO",
+      "quantity": "1.000",
+      "amount": "2.97",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Garbanzo pedro cocido 400g ECO",
+      "quantity": "1.000",
+      "amount": "2.97",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Dátiles sin hueso 250g ECO",
+      "quantity": "1.000",
+      "amount": "3.70",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Dátiles sin hueso 250g ECO",
+      "quantity": "1.000",
+      "amount": "3.70",
+      "category_slug": "groceries"
+    },
+    {
+      "name_original": "Albaricoque Rapunzel 250 grs. ECO",
+      "quantity": "1.000",
+      "amount": "8.79",
+      "category_slug": "groceries"
+    }
+  ],
+  "discount_total": "0.00",
+  "notes": "Owner household, pulled 2026-11-16. The only date-shaped string is the document number 2026/T60520/00049240, and production read it as 2026-05-20 on a receipt from October - invention, the failure ADR-0015 says to judge first. No date is printed, so none may be extracted. 27 lines with identical runs (three Aguacate, four Mejillon) that must stay separate, and three weighed lines. Lines sum exactly to the 110.87 printed. The household saved 113.27 with a 28th item added by hand - not on this image, so not in the label."
+}

@@ -1,0 +1,17 @@
+{
+  "source": "images/amazon-order.jpg",
+  "document_type": "screenshot",
+  "merchant": "Amazon",
+  "date": "2026-08-02",
+  "total": "59.99",
+  "currency": "EUR",
+  "expected_flags": "Subtotal/VAT/postage summary lines are not products; exactly one line item.",
+  "line_items": [
+    {
+      "name_original": "Chidiam Children's 3-in-1 Do...",
+      "quantity": "1",
+      "amount": "59.99",
+      "category_slug": "kids"
+    }
+  ]
+}
