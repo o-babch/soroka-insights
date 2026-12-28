@@ -51,3 +51,23 @@ def test_receipt_rejects_bad_currency_and_comma_decimals():
         Receipt.model_validate({**base, "currency": "euro"})
     with pytest.raises(ValidationError):
         Receipt.model_validate({**base, "currency": "EUR", "total": "1,90"})
+
+
+def test_receipt_allows_a_missing_merchant():
+    from soroka_insights.receipts import Receipt
+
+    receipt = Receipt.model_validate(
+        {"merchant": None, "purchased_on": None, "currency": "EUR", "items": [], "total": "1.90"}
+    )
+
+    assert receipt.merchant is None
+
+
+def test_receipt_allows_a_missing_total():
+    from soroka_insights.receipts import Receipt
+
+    receipt = Receipt.model_validate(
+        {"merchant": "Bank", "purchased_on": None, "currency": "EUR", "items": [], "total": None}
+    )
+
+    assert receipt.total is None

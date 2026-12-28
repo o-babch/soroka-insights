@@ -52,7 +52,8 @@ def main() -> None:
     returned = {(i["description"], Decimal(i["total"])) for i in got["items"]}
 
     print(json.dumps(got, indent=2))
-    print("total matches:", Decimal(got["total"]) == truth.total)
+    got_total = Decimal(got["total"]) if got["total"] is not None else None
+    print("total matches:", got_total == truth.total)
     print("items matched:", len(expected & returned), "of", len(expected))
 
 

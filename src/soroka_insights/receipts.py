@@ -13,8 +13,10 @@ class LineItem(BaseModel):
 
 
 class Receipt(BaseModel):
-    merchant: str
+    merchant: str | None = Field(description="Shop name; null when the capture shows none.")
     purchased_on: date | None = Field(description="Purchase date; null when not printed.")
     currency: str = Field(pattern=r"^[A-Z]{3}$", description="ISO 4217 code, e.g. EUR.")
     items: list[LineItem]
-    total: Decimal = Field(description=f"Grand total the customer paid. {_DECIMAL}")
+    total: Decimal | None = Field(
+        description=f"Grand total the customer paid; null when none is printed. {_DECIMAL}"
+    )

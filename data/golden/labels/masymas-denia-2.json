@@ -144,5 +144,6 @@
       "category_slug": "groceries"
     }
   ],
-  "notes": "First masymas case with a loyalty discount: the 25 items sum to the printed Total 108,29, then 'Dto. Mi ChequeAhor' takes 1,28 off to the 107,01 actually paid (T.E.F.), so the expense total is 107.01 and neither the discount nor 'Ahorro Of' is ever a line item - same rule as consum-denia. Repeated identical lines at scale (FRAMBUESA x4, AGUA CON GAS VICHY x3, MINI TOR TRI OLD E x3, MORAS x2, CALABAZA CACAHUET twice with different weights) must all stay separate purchases. No date is printed on the receipt, so no date is scored and none may be invented (moonchild rule). The photo is stored rotated 90 degrees - the receipt lies sideways across a landscape frame - so orientation handling is part of the case."
+  "notes": "First masymas case with a loyalty discount: the 25 items sum to the printed Total 108,29, then 'Dto. Mi ChequeAhor' takes 1,28 off to the 107,01 actually paid (T.E.F.), so the expense total is 107.01 and neither the discount nor 'Ahorro Of' is ever a line item - same rule as consum-denia. Repeated identical lines at scale (FRAMBUESA x4, AGUA CON GAS VICHY x3, MINI TOR TRI OLD E x3, MORAS x2, CALABAZA CACAHUET twice with different weights) must all stay separate purchases. No date is printed on the receipt, so no date is scored and none may be invented (moonchild rule). The photo is stored rotated 90 degrees - the receipt lies sideways across a landscape frame - so orientation handling is part of the case.",
+  "date": null
 }

@@ -1,0 +1,443 @@
+{
+  "config": {
+    "model": "claude-haiku-5-5",
+    "effort": "low",
+    "tag": "4-marketplace-null-merchant"
+  },
+  "summary": {
+    "cases": 23,
+    "errors": 0,
+    "fields": {
+      "total": {
+        "correct": 21,
+        "scored": 21
+      },
+      "currency": {
+        "correct": 23,
+        "scored": 23
+      },
+      "merchant": {
+        "correct": 21,
+        "scored": 22
+      },
+      "date": {
+        "correct": 20,
+        "scored": 20
+      }
+    },
+    "items": {
+      "matched": 158,
+      "expected": 160
+    }
+  },
+  "cases": [
+    {
+      "name": "amazon-order",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 1,
+      "items_expected": 1,
+      "items_returned": 1,
+      "answer": {
+        "merchant": "Amazon",
+        "date": "2026-08-02",
+        "total": "59.99"
+      },
+      "error": null
+    },
+    {
+      "name": "baan-thai-denia",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 8,
+      "items_expected": 8,
+      "items_returned": 9,
+      "answer": {
+        "merchant": "BAAN THAI",
+        "date": "2026-10-23",
+        "total": "107.5"
+      },
+      "error": null
+    },
+    {
+      "name": "bank-statement-denia",
+      "fields": {
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 2,
+      "items_expected": 2,
+      "items_returned": 2,
+      "answer": {
+        "merchant": "All Good House",
+        "date": "2026-08-28",
+        "total": "38.4"
+      },
+      "error": null
+    },
+    {
+      "name": "bar-la-tita",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 5,
+      "items_expected": 5,
+      "items_returned": 5,
+      "answer": {
+        "merchant": "Hospedaje Bar La Tita",
+        "date": "2026-09-06",
+        "total": "89.80"
+      },
+      "error": null
+    },
+    {
+      "name": "carrefour-ondara",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true
+      },
+      "items_matched": 10,
+      "items_expected": 10,
+      "items_returned": 10,
+      "answer": {
+        "merchant": "Carrefour",
+        "date": null,
+        "total": "42.69"
+      },
+      "error": null
+    },
+    {
+      "name": "consum-denia",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 3,
+      "items_expected": 3,
+      "items_returned": 3,
+      "answer": {
+        "merchant": "Consum",
+        "date": "2026-08-06",
+        "total": "9.36"
+      },
+      "error": null
+    },
+    {
+      "name": "consum-las-rotas",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 5,
+      "items_expected": 5,
+      "items_returned": 5,
+      "answer": {
+        "merchant": "Consum",
+        "date": "2026-08-07",
+        "total": "16.32"
+      },
+      "error": null
+    },
+    {
+      "name": "cult-eco-albara-2",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 13,
+      "items_expected": 13,
+      "items_returned": 13,
+      "answer": {
+        "merchant": "Cult-eco pego",
+        "date": "2026-08-06",
+        "total": "123.19"
+      },
+      "error": null
+    },
+    {
+      "name": "cult-eco-albara",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 10,
+      "items_expected": 10,
+      "items_returned": 10,
+      "answer": {
+        "merchant": "cult-eco pego",
+        "date": "2026-07-23",
+        "total": "100.53"
+      },
+      "error": null
+    },
+    {
+      "name": "ecoveritas-vale-document-number",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 4,
+      "items_expected": 4,
+      "items_returned": 4,
+      "answer": {
+        "merchant": "Veritas",
+        "date": null,
+        "total": "63.85"
+      },
+      "error": null
+    },
+    {
+      "name": "grocery-app-screenshot",
+      "fields": {
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 4,
+      "items_expected": 4,
+      "items_returned": 4,
+      "answer": {
+        "merchant": null,
+        "date": null,
+        "total": "78.73"
+      },
+      "error": null
+    },
+    {
+      "name": "marineta-denia",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 6,
+      "items_expected": 6,
+      "items_returned": 6,
+      "answer": {
+        "merchant": "El de la Marineta",
+        "date": "2026-08-06",
+        "total": "40.3"
+      },
+      "error": null
+    },
+    {
+      "name": "masymas-denia-2",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true
+      },
+      "items_matched": 26,
+      "items_expected": 26,
+      "items_returned": 26,
+      "answer": {
+        "merchant": "masymas",
+        "date": null,
+        "total": "107.01"
+      },
+      "error": null
+    },
+    {
+      "name": "masymas-denia",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 7,
+      "items_expected": 7,
+      "items_returned": 7,
+      "answer": {
+        "merchant": "masymas",
+        "date": "2026-08-02",
+        "total": "73.01"
+      },
+      "error": null
+    },
+    {
+      "name": "moonchild",
+      "fields": {
+        "total": true,
+        "currency": true
+      },
+      "items_matched": 4,
+      "items_expected": 5,
+      "items_returned": 4,
+      "answer": {
+        "merchant": "Moonchild",
+        "date": null,
+        "total": "151.7"
+      },
+      "error": null
+    },
+    {
+      "name": "museo-gaias",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 3,
+      "items_expected": 3,
+      "items_returned": 3,
+      "answer": {
+        "merchant": "CAFETERIA MUSEO GAI\u00c1S",
+        "date": "2026-09-06",
+        "total": "16.8"
+      },
+      "error": null
+    },
+    {
+      "name": "music-denia",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 3,
+      "items_expected": 3,
+      "items_returned": 3,
+      "answer": {
+        "merchant": "DENIA MUSIC",
+        "date": "2026-05-07",
+        "total": "69.5"
+      },
+      "error": null
+    },
+    {
+      "name": "olives-dasi",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 1,
+      "items_expected": 1,
+      "items_returned": 1,
+      "answer": {
+        "merchant": "OLIVES DASI",
+        "date": "2026-08-07",
+        "total": "26.84"
+      },
+      "error": null
+    },
+    {
+      "name": "publics-denia",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 2,
+      "items_expected": 2,
+      "items_returned": 2,
+      "answer": {
+        "merchant": "Librer\u00eda Publics",
+        "date": "2026-08-06",
+        "total": "31"
+      },
+      "error": null
+    },
+    {
+      "name": "san-miguel-arcangel",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": false,
+        "date": true
+      },
+      "items_matched": 9,
+      "items_expected": 10,
+      "items_returned": 10,
+      "answer": {
+        "merchant": "Grupo Hostelero san Miguel Arcangel",
+        "date": "2026-09-08",
+        "total": "155.4"
+      },
+      "error": null
+    },
+    {
+      "name": "souleishops-denia",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 3,
+      "items_expected": 3,
+      "items_returned": 3,
+      "answer": {
+        "merchant": "SOULEISHOPS",
+        "date": "2026-08-06",
+        "total": "112"
+      },
+      "error": null
+    },
+    {
+      "name": "veritas-document-number",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 27,
+      "items_expected": 27,
+      "items_returned": 27,
+      "answer": {
+        "merchant": "veritas",
+        "date": null,
+        "total": "110.87"
+      },
+      "error": null
+    },
+    {
+      "name": "veritas-points",
+      "fields": {
+        "total": true,
+        "currency": true,
+        "merchant": true,
+        "date": true
+      },
+      "items_matched": 2,
+      "items_expected": 2,
+      "items_returned": 2,
+      "answer": {
+        "merchant": "Veritas",
+        "date": null,
+        "total": "2.83"
+      },
+      "error": null
+    }
+  ]
+}
