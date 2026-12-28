@@ -11,7 +11,7 @@ measures every choice: extraction, retrieval, agents, evals, observability and f
 | 1 | Python service: receipt extraction with structured output | done |
 | 2 | Data and retrieval: pgvector, hybrid search, recall@k, MRR | next |
 | 3-5 | One expense agent in LangGraph, Claude Agent SDK, Microsoft Agent Framework | planned |
-| 6-7 | Evals: dataset, code metrics, LLM-as-judge with human agreement | planned |
+| 6-7 | Evals: dataset, code metrics, LLM-as-judge with human agreement | golden set and code metrics done |
 | 8 | Observability with Langfuse | planned |
 | 9-10 | QLoRA fine-tune vs base model vs Claude | planned |
 | 11 | AWS deploy with Bedrock | planned |
@@ -42,6 +42,36 @@ Docker cannot see the `ant` sign-in. To run in Docker instead, put `ANTHROPIC_AP
 
 The example renders a receipt image from a known `Receipt`, posts it to `/extract` and compares the
 answer with the truth.
+
+## Evals
+
+`data/golden` holds real receipts with hand-checked labels. The runner sends each image case
+to the extractor, compares merchant, date, total and currency with the label, and matches
+line items by amount:
+
+```sh
+uv run python evals/run_golden.py --model claude-haiku-5-5 --effort low --tag my-change
+```
+
+Each run is saved in `evals/results/`. The prompt was grown one rule at a time, each rule
+aimed at the failures of the run before it (Haiku 5.5, effort `low`, 23 image cases). All rows
+are scored with the current scorer:
+
+| Step | Merchant | Date | Total | Items | Errors |
+| --- | --- | --- | --- | --- | --- |
+| Baseline: three-sentence prompt | 14/22 | 20/22 | 18/23 | 157/160 | 0 |
+| 1. Shop name, not the owning company | 20/22 | 21/22 | 18/23 | 158/160 | 0 |
+| 2. Vouchers and handwritten corrections lower the total | 19/22 | 20/22 | 21/23 | 152/160 | 1 |
+| 3. Day-first dates; today's date for a missing year | 19/22 | 21/22 | 21/23 | 154/160 | 1 |
+| 4. Marketplace orders; merchant may be null | 21/22 | 22/22 | 21/23 | 158/160 | 0 |
+| 5. Total may be null when none is printed | 21/22 | 22/22 | 23/23 | 158/160 | 0 |
+
+The same prompt can differ by a case between runs: a rerun of step 4 matched 156 items, not
+158. So a one-case change is noise until a rerun repeats it, and steps 2 and 3 were kept
+because they fixed the cases they aimed at, not because every column went up.
+
+Examples in the prompt must not come from the eval set. The first version of step 2 used this
+set's own numbers, so it was rewritten with made-up ones and rerun before it counted.
 
 ## Design notes
 

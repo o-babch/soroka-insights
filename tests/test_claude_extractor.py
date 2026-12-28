@@ -98,3 +98,13 @@ async def test_incomplete_or_invalid_output_raises_failed(response):
 
     with pytest.raises(ExtractionFailed):
         await ClaudeReceiptExtractor(client, model="m").extract(b"x", "image/png")
+
+
+async def test_tells_the_model_todays_date():
+    client, messages = fake_client(message(RECEIPT.model_dump_json()))
+    extractor = ClaudeReceiptExtractor(client, model="m", today=lambda: date(2026, 12, 28))
+
+    await extractor.extract(b"x", "image/png")
+
+    text_block = messages.kwargs["messages"][0]["content"][1]
+    assert "2026-12-28" in text_block["text"]
